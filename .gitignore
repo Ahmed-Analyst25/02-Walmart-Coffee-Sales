@@ -1,0 +1,9 @@
+*.bkp
+*.tmp
+~$*
+.env
+.env.*
+Thumbs.db
+.DS_Store
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
