@@ -132,7 +132,6 @@ The first query should return **3,636** orders, **3,636** distinct timestamps, *
 | Editable dashboard | [walmart_project.pbix](walmart_project.pbix) |
 | Report walkthrough | [Power BI video](walmart_project%20-%20Power%20BI.mp4) |
 | Original report images | [docs](docs/) |
-| Original artwork | [assets](assets/) |
 
 ---
 
